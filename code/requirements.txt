@@ -1,0 +1,8 @@
+colpali_engine==0.3.14
+gepa==0.1.1
+Pillow==12.1.1
+python-dotenv==1.2.2
+torch==2.10.0
+transformers==5.0.0
+litellm
+ipywidgets
